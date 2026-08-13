@@ -6,7 +6,7 @@ docker pull selenium/hub
 docker pull selenium/node-chrome
 docker pull selenium/node-firefox
 
-Create the container with ceter hub - 
+Create the container with center hub - 
 
 docker network create grid
 docker run -d -p 4442-4444:4442-4444 --net grid --name selenium-hub selenium/hub
