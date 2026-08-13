@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-13T11:54:04 IST" name="Suite" finished-at="2026-08-13T11:54:14 IST" duration-ms="9575">
+    <groups>
+    </groups>
+    <test started-at="2026-08-13T11:54:04 IST" name="Linux-Chrome" finished-at="2026-08-13T11:54:14 IST" duration-ms="9392">
+      <class name="TestScenarios.TestCase2">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestScenarios.TestCase2@17f7cd29]" started-at="2026-08-13T11:54:04 IST" name="setup" finished-at="2026-08-13T11:54:06 IST" duration-ms="1250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openDemoShopURL()[pri:0, instance:TestScenarios.TestCase2@17f7cd29]" started-at="2026-08-13T11:54:06 IST" name="openDemoShopURL" finished-at="2026-08-13T11:54:09 IST" duration-ms="2984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDemoShopURL -->
+        <test-method signature="openLoginPage()[pri:1, instance:TestScenarios.TestCase2@17f7cd29]" started-at="2026-08-13T11:54:09 IST" name="openLoginPage" finished-at="2026-08-13T11:54:09 IST" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="testLogin()[pri:2, instance:TestScenarios.TestCase2@17f7cd29]" started-at="2026-08-13T11:54:09 IST" name="testLogin" finished-at="2026-08-13T11:54:14 IST" duration-ms="4468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="closeAll()[pri:0, instance:TestScenarios.TestCase2@17f7cd29]" started-at="2026-08-13T11:54:14 IST" name="closeAll" finished-at="2026-08-13T11:54:14 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeAll -->
+      </class> <!-- TestScenarios.TestCase2 -->
+    </test> <!-- Linux-Chrome -->
+    <test started-at="2026-08-13T11:54:04 IST" name="Linux-Firefox" finished-at="2026-08-13T11:54:14 IST" duration-ms="9575">
+      <class name="TestScenarios.TestCase">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestScenarios.TestCase@610f7aa]" started-at="2026-08-13T11:54:04 IST" name="setup" finished-at="2026-08-13T11:54:08 IST" duration-ms="3098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openDemoblazeURL()[pri:0, instance:TestScenarios.TestCase@610f7aa]" started-at="2026-08-13T11:54:08 IST" name="openDemoblazeURL" finished-at="2026-08-13T11:54:09 IST" duration-ms="1907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDemoblazeURL -->
+        <test-method signature="testLogin()[pri:1, instance:TestScenarios.TestCase@610f7aa]" started-at="2026-08-13T11:54:09 IST" name="testLogin" finished-at="2026-08-13T11:54:14 IST" duration-ms="4098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="closeAll()[pri:0, instance:TestScenarios.TestCase@610f7aa]" started-at="2026-08-13T11:54:14 IST" name="closeAll" finished-at="2026-08-13T11:54:14 IST" duration-ms="442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeAll -->
+      </class> <!-- TestScenarios.TestCase -->
+    </test> <!-- Linux-Firefox -->
+  </suite> <!-- Suite -->
+</testng-results>
